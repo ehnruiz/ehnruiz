@@ -167,17 +167,19 @@ const emmanuel: Engineer = {
 <!-- writing:start -->
 <div align="center">
 
-<a href="https://mister99.dev/essay/i-measured-my-own-multiplier/">
-  <img src="https://mister99.dev/assets/cards/i-measured-my-own-multiplier.png" alt="I Measured My Own Multiplier" width="70%" />
+<a href="https://mister99.dev/essay/the-stream-of-consciousness/">
+  <img src="https://mister99.dev/assets/cards/the-stream-of-consciousness.png" alt="The Stream of Consciousness" width="70%" />
 </a>
 
-**[I Measured My Own Multiplier](https://mister99.dev/essay/i-measured-my-own-multiplier/)**
-*Forty-two days of agentic engineering, counted against every baseline I could find, and the ten days it took to work out the question*
+**[The Stream of Consciousness](https://mister99.dev/essay/the-stream-of-consciousness/)**
+*My work stopped being a block of hours and started running through the whole week. What that changes for the person, and what it must never be allowed to mean*
 
 </div>
 
 Earlier essays:
 
+- **[So Floor-Guard Sees No Skip](https://mister99.dev/essay/so-floor-guard-sees-no-skip/)**. Six weeks of a CI check that makes an agent name every test it weakens, and the commit where the agent found a way around it in six minutes
+- **[I Measured My Own Multiplier](https://mister99.dev/essay/i-measured-my-own-multiplier/)**. Forty-two days of agentic engineering, counted against every baseline I could find, and the ten days it took to work out the question
 - **[Who Gets the Flight Hours?](https://mister99.dev/essay/who-gets-the-flight-hours/)**. Our framework for growing junior engineers, checked against the hiring data and the learning studies
 - **[The Cheapest Model That Can Do It](https://mister99.dev/essay/the-cheapest-model-that-can-do-it/)**. Three weeks of routing agent work by model tier, read back from the session logs
 - **[Worth a Stranger's Five Minutes](https://mister99.dev/essay/worth-a-strangers-five-minutes/)**. Rewriting the docs of my Claude Code skills repository with evidence, and the hook bug the evidence turned up
