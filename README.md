@@ -168,7 +168,7 @@ const emmanuel: Engineer = {
 <div align="center">
 
 <a href="https://mister99.dev/essay/the-stream-of-consciousness/">
-  <img src="https://mister99.dev/assets/cards/the-stream-of-consciousness.png" alt="The Stream of Consciousness" width="70%" />
+  <img src="https://mister99.dev/assets/cards/the-stream-of-consciousness-grid.png" alt="The Stream of Consciousness" width="70%" />
 </a>
 
 **[The Stream of Consciousness](https://mister99.dev/essay/the-stream-of-consciousness/)**
