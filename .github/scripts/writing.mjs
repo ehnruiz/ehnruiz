@@ -8,9 +8,17 @@ const SITE = 'https://mister99.dev';
 const START = '<!-- writing:start -->';
 const END = '<!-- writing:end -->';
 
+// The token goes to api.github.com only. Without it, calls share the runner's IP allowance of 60 an hour and can get a 403.
+const TOKEN = process.env.GITHUB_TOKEN;
+
 async function get(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': 'ehnruiz-profile' } });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
+  const headers = { 'User-Agent': 'ehnruiz-profile' };
+  if (TOKEN && new URL(url).hostname === 'api.github.com') headers.Authorization = `Bearer ${TOKEN}`;
+  const res = await fetch(url, { headers });
+  if (!res.ok) {
+    const body = (await res.text().catch(() => '')).slice(0, 300);
+    throw new Error(`${res.status} ${url}${body ? `\n${body}` : ''}`);
+  }
   return res;
 }
 
