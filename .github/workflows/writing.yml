@@ -17,6 +17,8 @@ jobs:
         with:
           node-version: 22
       - run: node .github/scripts/writing.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if changed
         run: |
           if git diff --quiet README.md; then exit 0; fi
